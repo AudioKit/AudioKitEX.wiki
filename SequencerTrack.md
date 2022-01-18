@@ -257,6 +257,53 @@ public func seek(to position: Double)
 </dd>
 </dl>
 
+### `add(noteNumber:velocity:channel:position:duration:)`
+
+<dl>
+<dt><code>!os(tvOS)</code></dt>
+<dd>
+
+Add a MIDI noteOn and noteOff to the track
+
+``` swift
+public func add(noteNumber: MIDINoteNumber,
+                    velocity: MIDIVelocity = 127,
+                    channel: MIDIChannel = 0,
+                    position: Double,
+                    duration: Double) 
+```
+
+#### Parameters
+
+  - noteNumber: MIDI Note number to add
+  - velocity: Velocity of the note
+  - channel: Channel to place the note on
+  - position: Location in beats of the new note
+  - duration: Duration in beats of the new note
+
+</dd>
+</dl>
+
+### `add(event:position:)`
+
+<dl>
+<dt><code>!os(tvOS)</code></dt>
+<dd>
+
+Add a MIDI event to the track
+
+``` swift
+public func add(event: MIDIEvent, position: Double) 
+```
+
+#### Parameters
+
+  - event: Event to add
+  - position: Location in time in beats to add the event at
+
+</dd>
+</dl>
+
 ### `clear()`
 
 <dl>

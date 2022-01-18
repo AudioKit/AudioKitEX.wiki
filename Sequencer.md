@@ -270,10 +270,11 @@ public func load(midiFile: MIDIFile)
 <dt><code>!os(tvOS)</code></dt>
 <dd>
 
-Add a MIDI note to the track
+Add a MIDI noteOn and noteOff to the track
 
 ``` swift
-public func add(noteNumber: MIDINoteNumber,
+@available(*, deprecated, message: "Access track directly for editing - sequencer.tracks[i].add(...)")
+    public func add(noteNumber: MIDINoteNumber,
                     velocity: MIDIVelocity = 127,
                     channel: MIDIChannel = 0,
                     position: Double,
@@ -302,7 +303,8 @@ public func add(noteNumber: MIDINoteNumber,
 Add a MIDI event to the track
 
 ``` swift
-public func add(event: MIDIEvent, position: Double, trackIndex: Int = 0) 
+@available(*, deprecated, message: "Access track directly for editing - sequencer.tracks[i].add(...)")
+    public func add(event: MIDIEvent, position: Double, trackIndex: Int = 0) 
 ```
 
 #### Parameters
@@ -395,7 +397,7 @@ Track associated with the given node
 Add track associated with a node
 
 ``` swift
-public func addTrack(for node: Node) -> SequencerTrack 
+@discardableResult public func addTrack(for node: Node) -> SequencerTrack 
 ```
 
 #### Parameters
