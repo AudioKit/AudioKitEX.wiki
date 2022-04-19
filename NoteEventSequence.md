@@ -62,7 +62,7 @@ public var notes: [SequenceNote]
 <dt><code>!os(tvOS)</code></dt>
 <dd>
 
-Array of sequenc events
+Array of sequence events
 
 ``` swift
 public var events: [SequenceEvent]
@@ -144,7 +144,7 @@ public mutating func removeNote(at position: Double)
 <dt><code>!os(tvOS)</code></dt>
 <dd>
 
-Remove all occurences of a certain MIDI Note nUmber
+Remove all occurrences of a certain MIDI Note nUmber
 
 ``` swift
 public mutating func removeAllInstancesOf(noteNumber: MIDINoteNumber) 

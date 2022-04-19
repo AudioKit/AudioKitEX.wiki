@@ -371,7 +371,7 @@ public func pause()
 <dt><code>!os(tvOS)</code></dt>
 <dd>
 
-Retrived a track for a given node
+Retrieved a track for a given node
 
 ``` swift
 public func getTrackFor(node: Node) -> SequencerTrack? 

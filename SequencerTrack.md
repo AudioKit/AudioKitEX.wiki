@@ -41,7 +41,7 @@ public init(targetNode: Node?)
 Node sequencer sends data to
 
 ``` swift
-public var targetNode: Node?
+public var targetNode: Node? 
 ```
 
 </dd>
@@ -152,19 +152,6 @@ public var sequence
 </dd>
 </dl>
 
-### `renderObserver`
-
-<dl>
-<dt><code>!os(tvOS)</code></dt>
-<dd>
-
-``` swift
-public var renderObserver: AURenderObserver?
-```
-
-</dd>
-</dl>
-
 ## Methods
 
 ### `play()`
@@ -233,7 +220,7 @@ public func stop()
 <dt><code>!os(tvOS)</code></dt>
 <dd>
 
-Set the current position to the start ofthe track
+Set the current position to the start of the track
 
 ``` swift
 public func rewind() 
