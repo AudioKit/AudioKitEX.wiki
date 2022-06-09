@@ -19,7 +19,7 @@ public struct NoteEventSequence: Equatable
 
 ## Initializers
 
-### `init(notes:events:)`
+### `init(notes:events:totalDuration:)`
 
 <dl>
 <dt><code>!os(tvOS)</code></dt>
@@ -28,7 +28,7 @@ public struct NoteEventSequence: Equatable
 Initialize with notes and events
 
 ``` swift
-public init(notes: [SequenceNote] = [], events: [SequenceEvent] = []) 
+public init(notes: [SequenceNote] = [], events: [SequenceEvent] = [], totalDuration: Double = 0.0) 
 ```
 
 #### Parameters
